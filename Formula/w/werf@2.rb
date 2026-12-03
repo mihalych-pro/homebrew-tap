@@ -23,23 +23,23 @@ class WerfAT2 < Formula
 
   on_macos do
     on_intel do
-      url "https://tuf.werf.io/targets/releases/2.84.1/darwin-amd64/bin/werf"
-      sha256 "1f55f52e8205d5d8f6e963ff72c04bf202bff1c542f44edbd6f6ffca9dac224e"
+      url "https://tuf.werf.io/targets/releases/2.85.0/darwin-amd64/bin/werf"
+      sha256 "9450a4aeb3cfa30582e5633a2093933addebd18cc9125f77fefdabf9aaa7dae2"
     end
     on_arm do
-      url "https://tuf.werf.io/targets/releases/2.84.1/darwin-arm64/bin/werf"
-      sha256 "cd0581676b0bd611e9ac24ee3b86fa9009ea56591f9959c62b1c162127fb3937"
+      url "https://tuf.werf.io/targets/releases/2.85.0/darwin-arm64/bin/werf"
+      sha256 "bb22dbc0b1a7b50087629681247250578a1787e4b0568d62b5ca249529b1862a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://tuf.werf.io/targets/releases/2.84.1/linux-amd64/bin/werf"
-      sha256 "a47a7d8a674c3c4ce12db6c765d67a2f772e078922ed7dc6327f41746f384f41"
+      url "https://tuf.werf.io/targets/releases/2.85.0/linux-amd64/bin/werf"
+      sha256 "f5bd61f821f9e2181845c1830c97b38f3463cb468f4db81beedf88c833de38c5"
     end
     on_arm do
-      url "https://tuf.werf.io/targets/releases/2.84.1/linux-arm64/bin/werf"
-      sha256 "782a9a04f80e41b7ae893193b63265c3cf15ca64f4a7172fa9d38a15fcaf80b2"
+      url "https://tuf.werf.io/targets/releases/2.85.0/linux-arm64/bin/werf"
+      sha256 "ee30aabdcb0c88632382b65744ac4369a4fb8902308fbafad7ca133b5f0ffc53"
     end
   end
 
