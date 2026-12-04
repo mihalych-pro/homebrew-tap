@@ -13,8 +13,8 @@ class DeckhouseCli < Formula
   # Pointing it at the source of the same tag is core's own shape (see
   # `graalvm`) and keeps the formula from claiming an arm64 binary that does not
   # exist. Nothing is ever fetched from it: the requirement fails first.
-  url "https://github.com/deckhouse/deckhouse-cli/archive/refs/tags/v0.34.9.tar.gz"
-  sha256 "a159c8b9c77c0433318057cb96eeeb4e8f5a3c871e698e4f607e50f5247a0d58"
+  url "https://github.com/deckhouse/deckhouse-cli/archive/refs/tags/v0.34.11.tar.gz"
+  sha256 "0ee3ccf8faa894caab5f8cf6165086e0e31e3e27702e145ae11e3488942aa9f3"
   license "Apache-2.0"
 
   livecheck do
@@ -27,12 +27,12 @@ class DeckhouseCli < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.9/d8-v0.34.9-darwin-amd64.tar.gz"
-      sha256 "30f52895e1c00f554e39f60b60e769a38479ddcaf6984667b11e1d3d11d7bda3"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-darwin-amd64.tar.gz"
+      sha256 "0a35852b3d29d0085a8060f1b2d38b63026e0e3875ffce45c7288353527020e5"
     end
     on_arm do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.9/d8-v0.34.9-darwin-arm64.tar.gz"
-      sha256 "2bd4f6ba209007f2084e4716f07f76ddcec2df8d41901d718c04ff4c541def8a"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-darwin-arm64.tar.gz"
+      sha256 "7d734144c524078e40c8a06248f80c47d8ac352b8c7ffdbb72c9f479e0487f49"
     end
   end
 
@@ -40,8 +40,8 @@ class DeckhouseCli < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.9/d8-v0.34.9-linux-amd64.tar.gz"
-      sha256 "64e3324a1fcc3e088f6dd22754e05f65c7753bac59baab0c0b9e286871350f94"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-linux-amd64.tar.gz"
+      sha256 "6ab06a5c625288a15ce11983326f8ad328b6bd713dce29207f2bf5e92c834c9b"
     end
   end
 
