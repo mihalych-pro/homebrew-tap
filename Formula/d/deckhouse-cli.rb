@@ -13,8 +13,8 @@ class DeckhouseCli < Formula
   # Pointing it at the source of the same tag is core's own shape (see
   # `graalvm`) and keeps the formula from claiming an arm64 binary that does not
   # exist. Nothing is ever fetched from it: the requirement fails first.
-  url "https://github.com/deckhouse/deckhouse-cli/archive/refs/tags/v0.34.11.tar.gz"
-  sha256 "0ee3ccf8faa894caab5f8cf6165086e0e31e3e27702e145ae11e3488942aa9f3"
+  url "https://github.com/deckhouse/deckhouse-cli/archive/refs/tags/v0.34.12.tar.gz"
+  sha256 "2ecb1a9b5f17ee05b7a29c0460549ed915eaeb62d058f02eaee7b20c2a2223c2"
   license "Apache-2.0"
 
   livecheck do
@@ -27,12 +27,12 @@ class DeckhouseCli < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-darwin-amd64.tar.gz"
-      sha256 "0a35852b3d29d0085a8060f1b2d38b63026e0e3875ffce45c7288353527020e5"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.12/d8-v0.34.12-darwin-amd64.tar.gz"
+      sha256 "0175fe1a534ae91904c43ad444624106aea7af83fa4e6ca93bafdd37c73a14a4"
     end
     on_arm do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-darwin-arm64.tar.gz"
-      sha256 "7d734144c524078e40c8a06248f80c47d8ac352b8c7ffdbb72c9f479e0487f49"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.12/d8-v0.34.12-darwin-arm64.tar.gz"
+      sha256 "259220cc822fcfafb10c8f1b1d2b7e29b92673cf4ea86d0a2e35dc8c6d21cdda"
     end
   end
 
@@ -40,8 +40,8 @@ class DeckhouseCli < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.11/d8-v0.34.11-linux-amd64.tar.gz"
-      sha256 "6ab06a5c625288a15ce11983326f8ad328b6bd713dce29207f2bf5e92c834c9b"
+      url "https://github.com/deckhouse/deckhouse-cli/releases/download/v0.34.12/d8-v0.34.12-linux-amd64.tar.gz"
+      sha256 "81abc275992ad41c6cf7793830744142c73fbe6f107911192a526a6c88b3d0b8"
     end
   end
 
