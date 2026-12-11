@@ -39,7 +39,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@c262868c096d909fc278daa87ed9772967331ea3 # 2026.11.02.1
+        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
 
       - name: Give git a token to push with
         # setup-homebrew builds the working copy itself — `git init` plus
