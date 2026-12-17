@@ -15,23 +15,23 @@ class DeckhouseModuleTool < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/deckhouse/dmt/releases/download/v0.2.13/dmt-0.2.13-darwin-amd64.tar.gz"
-      sha256 "55cdde3637a2d6e3062730715da8bf6e73e2000ffd54ae8d1f1bf1a2f43e1c0b"
+      url "https://github.com/deckhouse/dmt/releases/download/v0.2.15/dmt-0.2.15-darwin-amd64.tar.gz"
+      sha256 "d0d4aed1b858edae2ffd706d06ac478742914a8286b0162ec9f3161528e41340"
     end
     on_arm do
-      url "https://github.com/deckhouse/dmt/releases/download/v0.2.13/dmt-0.2.13-darwin-arm64.tar.gz"
-      sha256 "5bbe5702bc72e1e96405d3c98b2e01204cc50356e0d9e58415c49bd725c4941c"
+      url "https://github.com/deckhouse/dmt/releases/download/v0.2.15/dmt-0.2.15-darwin-arm64.tar.gz"
+      sha256 "642eee790f99f87a71c7ed3cab4cf00bdc84d9aa2651408412294f554880919e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/deckhouse/dmt/releases/download/v0.2.13/dmt-0.2.13-linux-amd64.tar.gz"
-      sha256 "227a45368a995a5e37b5d21a16bc1c14970082f2b5d2da607f4094d514b3bb71"
+      url "https://github.com/deckhouse/dmt/releases/download/v0.2.15/dmt-0.2.15-linux-amd64.tar.gz"
+      sha256 "4406f9290eeaec5f18498c6a21c8f3ca3b0dd8dc1a9e913dcf72c4668df48668"
     end
     on_arm do
-      url "https://github.com/deckhouse/dmt/releases/download/v0.2.13/dmt-0.2.13-linux-arm64.tar.gz"
-      sha256 "e221188c6dc6564dc4768e8ce0f6e859a47685accaaf2ae84be5f8cf380c84d7"
+      url "https://github.com/deckhouse/dmt/releases/download/v0.2.15/dmt-0.2.15-linux-arm64.tar.gz"
+      sha256 "625ca5039c9a0c83fb72769dccf3ae69a53683a01410afc4f2345cf6415cf468"
     end
   end
 
