@@ -4,7 +4,7 @@ cask "kurlo" do
   # not served (see below). macOS is one universal build with no arch in its name.
   arch arm: "arm64", intel: "amd64"
 
-  version "3.3.2"
+  version "3.3.3"
   # Both checksums are those of SHA256SUMS.txt in the release. macOS ships a
   # single universal build, so arm and Intel share one. Linux is published for
   # amd64 alone: the arm64 AppImage the Linux url renders is not served and has
@@ -12,9 +12,9 @@ cask "kurlo" do
   # It still has to render something, because `brew tap` loads every cask under
   # every OS/arch pair and one resolving to no url fails the whole tap with
   # "Missing URL".
-  sha256 arm:          "89bd615bf3d2225281933ba4d9e1eed7a9c9ba19b65ebab5f7e9c647203a0dc5",
-         intel:        "89bd615bf3d2225281933ba4d9e1eed7a9c9ba19b65ebab5f7e9c647203a0dc5",
-         x86_64_linux: "5a6e1e408ba0435996dc8b0dcc5d2911035b3b7618e73a371a9c4feb6cc0c80f"
+  sha256 arm:          "19b9b16927db5455769ae314c806f8a02816bbb4bf614243df91ddfdca16a254",
+         intel:        "19b9b16927db5455769ae314c806f8a02816bbb4bf614243df91ddfdca16a254",
+         x86_64_linux: "0b95eff065381bf5eaa8f023896938b98b90cd10d0679f5d5fb8512945090f11"
 
   on_macos do
     # The bundle zipped for the in-app updater (`darwin-universal-app` in
