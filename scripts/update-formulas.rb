@@ -133,7 +133,7 @@ module TapUpdater
 
   # Returns [latest, skip_reason]; latest is nil when unresolvable.
   def check_latest(package)
-    skip = Homebrew::Livecheck::SkipConditions.skip_information(package, verbose: false)
+    skip = Homebrew::Livecheck::SkipConditions.skip_information(package)
     if skip.present?
       reason = Array(skip[:messages]).join("; ").presence || skip[:status]
       return [nil, reason]
