@@ -2,7 +2,7 @@ cask "hytale-launcher" do
   # Upstream lays its downloads out as `<os>/<arch>/hytale-launcher-<version>.<ext>`.
   arch arm: "arm64", intel: "amd64"
 
-  version "2026.12.03-bbec887"
+  version "2026.12.16-87a7459"
   # Only the two builds that exist: macOS is published for arm64 alone and Linux
   # for amd64 alone. The Linux checksum is the one
   # https://launcher.hytale.com/version/release/launcher.json names -- the same
@@ -14,8 +14,8 @@ cask "hytale-launcher" do
   # macOS Intel still has to render one, because `brew tap` loads every cask
   # under every macOS version and arch, and one resolving to no url fails the
   # whole tap with "Missing URL".
-  sha256 arm:          "a12a6681d41118401528a121a5022bdd323c2842a49afaf0f053277e6da5af15",
-         x86_64_linux: "38a50372236523f10c99883059b68ec433becc152e8f7dbf14acd0b69b513da4"
+  sha256 arm:          "a0432973c1a35b3cc3e20430d0e69e2667427740af9999de5b884d394d22cfe2",
+         x86_64_linux: "1ca396941766e5287856a48514c7b2962c876d784632c8238506b2b3a848415c"
 
   on_macos do
     # The `.dmg`, as homebrew-cask's own `hytale` uses, not the `.zip` the
