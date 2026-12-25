@@ -5,4 +5,4 @@
 | Cask | Description | Platforms | Version | Updated |
 | --- | --- | --- | --- | --- |
 | [hytale-launcher](Casks/h/hytale-launcher.rb) | Official Hytale Launcher | macOS (arm64), Linux (x86_64) | 2026.12.16-87a7459 | 2026-12-22 |
-| [kurlo](Casks/k/kurlo.rb) | Open-source API client with an agent inside | macOS (arm64, x86_64), Linux (x86_64) | 3.3.4 | 2026-12-22 |
+| [kurlo](Casks/k/kurlo.rb) | Open-source API client with an agent inside | macOS (arm64, x86_64), Linux (x86_64) | 3.4.0 | 2026-12-25 |
