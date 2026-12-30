@@ -71,7 +71,9 @@ module DocsGenerator
   # from_path loaders that still take one are internal to Homebrew.
   def load_package(kind, path)
     ref = "#{TAP_NAME}/#{path.basename(".rb")}"
-    (kind == :cask) ? Cask::CaskLoader.load(ref) : Formulary.factory(ref)
+    return Cask::CaskLoader.load(ref) if kind == :cask
+
+    Formulary.factory(ref)
   end
 
   # Whether a package is actually available on one simulated platform. Asking
@@ -86,7 +88,7 @@ module DocsGenerator
         required = if kind == :cask
           cask = load_package(:cask, path)
           next false if cask.url.blank?
-          next false unless (os == :macos) ? cask.supports_macos? : cask.supports_linux?
+          next false unless cask.valid_platform?
 
           cask.depends_on.arch&.filter_map { |entry| entry[:type] }
         else
@@ -131,14 +133,15 @@ module DocsGenerator
   end
 
   def entries_for(kind)
-    files = (kind == :cask) ? tap.cask_files : tap.formula_files
+    casks = kind == :cask
+    files = casks ? tap.cask_files : tap.formula_files
     files -= ignored(files)
 
     Homebrew::API.with_no_api_env do
       files.filter_map do |path|
         package = load_package(kind, path)
         Entry.new(
-          name:        (kind == :cask) ? package.token : package.name,
+          name:        casks ? package.token : package.name,
           description: package.desc,
           platforms:   platforms_for(kind, path),
           version:     package.version,
@@ -172,7 +175,11 @@ module DocsGenerator
 
     rows = entries_for(kind).map do |entry|
       known_version, known_date = previous[entry.name]
-      date = (known_version == entry.version.to_s) ? known_date : today
+      date = if known_version == entry.version.to_s
+        known_date
+      else
+        today
+      end
 
       "| [#{entry.name}](#{entry.link}) | #{cell(entry.description)} | " \
         "#{cell(entry.platforms)} | #{cell(entry.version)} | #{date} |"
