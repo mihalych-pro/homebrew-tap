@@ -24,6 +24,7 @@ cask "hytale-launcher" do
     url "https://launcher.hytale.com/builds/release/darwin/#{arch}/hytale-launcher-#{version}.dmg"
 
     depends_on arch: :arm64
+    depends_on macos: :monterey
 
     # Its CFBundleIdentifier is com.hypixel.hytale-launcher, which the zap
     # paths below key off.
