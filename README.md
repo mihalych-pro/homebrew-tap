@@ -30,6 +30,13 @@ This is the recommended form, and it removes any ambiguity: a bare name resolves
 to `homebrew/core` first, and `werf` exists there too, so plain
 `brew install werf` would get core's formula rather than this one.
 
+For Kubesmith, install either editor or both. They share settings and kubeconfig files.
+
+```bash
+brew install mihalych-pro/tap/kubesmith             # terminal: kubesmith
+brew install --cask mihalych-pro/tap/kubesmith-gui  # desktop: kubesmith-gui
+```
+
 ### Short names
 
 To type `brew install deckhouse-cli` instead, tap the repository and vouch for it

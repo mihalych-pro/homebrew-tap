@@ -5,5 +5,6 @@
 | Cask | Description | Platforms | Version | Updated |
 | --- | --- | --- | --- | --- |
 | [hytale-launcher](Casks/h/hytale-launcher.rb) | Official Hytale Launcher | macOS (arm64), Linux (x86_64) | 2026.12.16-87a7459 | 2026-12-22 |
+| [kubesmith-gui](Casks/k/kubesmith-gui.rb) | Desktop editor for Kubernetes kubeconfig files | macOS (arm64, x86_64), Linux (arm64, x86_64) | 1.1.0 | 2026-12-30 |
 | [kurlo](Casks/k/kurlo.rb) | Open-source API client with an agent inside | macOS (arm64, x86_64), Linux (x86_64) | 3.4.0 | 2026-12-25 |
 | [yandex-music-desktop](Casks/y/yandex-music-desktop.rb) | Tune in to Yandex Music and get personal recommendations | macOS (arm64, x86_64) | 5.133.2 | 2026-12-30 |

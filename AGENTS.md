@@ -58,8 +58,8 @@ makes `brew audit` report it as "redundant with version scanned from URL".
 **Cask urls must interpolate `#{version}`.** `Cask::URL#unversioned?` reads the
 raw source line, strips `#{arch}`, and calls any url still without `#{`
 unversioned, which makes audit demand `sha256 :no_check`. A url that
-interpolates *only* `version` is rendered by the bump script itself;
-`hytale-launcher` and `kurlo` interpolate `#{arch}` too, so they fall through to `bump-cask-pr`,
+interpolates *only* `version` is rendered by the bump script itself.
+URLs that also interpolate `#{arch}` go through `bump-cask-pr`,
 which re-evaluates the cask once per system. That is the path homebrew-cask's
 own per-platform casks take.
 
@@ -102,8 +102,8 @@ with `Cannot tap ...: invalid syntax in tap!`:
   The source is a fallback that is never fetched: the requirement fails first.
   homebrew-core has no exact precedent -- a core formula builds the source url
   it declares -- but the shape is valid and passes audit. Only `deckhouse-cli`
-  needs it; `deckhouse-module-tool`, `flant-flint`, `onion-gen`, `werf@2` and
-  `werf@3` publish all four binaries.
+  needs it; `deckhouse-module-tool`, `flant-flint`, `kubesmith`, `onion-gen`,
+  `werf@2` and `werf@3` publish all four binaries.
 - A **cask** is checked per OS. On macOS every version and arch must resolve a
   url (`Missing URL` otherwise), except versions its `depends_on macos:`
   excludes. On Linux the check is that a `sha256` matches, and a
@@ -230,10 +230,10 @@ auto-merge adjacent table rows. This is expected and self-healing: the merge
 workflow skips the conflicted pull request and re-dispatches the bump workflow,
 which rebuilds each branch from the new `main`.
 
-Both run on `ubuntu-latest`, x86_64. Every package loads on linux-arm64 too
-(thanks to `deckhouse-cli`'s source fallback), but only x86_64 has a real Linux
-artifact for every package -- `deckhouse-cli` and the casks publish none for
-arm64 -- so that is where `task audit --online` checks them all.
+Both run on `ubuntu-latest`, x86_64. Keep the bump job on x86_64 so the
+online audit can check every Linux package. `kubesmith` and `kubesmith-gui`
+ship both Linux architectures, while `deckhouse-cli`, `hytale-launcher` and
+`kurlo` ship Linux binaries only for x86_64.
 
 ## Reference
 
