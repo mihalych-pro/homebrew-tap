@@ -4,7 +4,7 @@
 
 | Formula | Description | Platforms | Version | Updated |
 | --- | --- | --- | --- | --- |
-| [deckhouse-cli](Formula/d/deckhouse-cli.rb) | Command-line client for the Deckhouse Kubernetes Platform | macOS (arm64, x86_64), Linux (x86_64) | 0.34.17 | 2026-12-21 |
+| [deckhouse-cli](Formula/d/deckhouse-cli.rb) | Command-line client for the Deckhouse Kubernetes Platform | macOS (arm64, x86_64), Linux (x86_64) | 0.34.19 | 2026-12-31 |
 | [deckhouse-module-tool](Formula/d/deckhouse-module-tool.rb) | Linter, renderer and test runner for Deckhouse modules | macOS (arm64, x86_64), Linux (arm64, x86_64) | 0.2.17 | 2026-12-22 |
 | [kubesmith](Formula/k/kubesmith.rb) | Terminal editor for Kubernetes kubeconfig files | macOS (arm64, x86_64), Linux (arm64, x86_64) | 1.1.0 | 2026-12-30 |
 | [onion-gen](Formula/o/onion-gen.rb) | Vanity address generator for Tor Onion Service v3 | macOS (arm64, x86_64), Linux (arm64, x86_64) | 1.0.2 | 2026-10-09 |
