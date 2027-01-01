@@ -15,23 +15,23 @@ class OnionGen < Formula
   # checks each download against it before writing the checksum here.
   on_macos do
     on_intel do
-      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.2/onion-gen-darwin-amd64"
-      sha256 "fff58216ee37c3416407d3677609f6714355d9c8842875c8da52bdf1d23ff79a"
+      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.3/onion-gen-darwin-amd64"
+      sha256 "88a2c8d7e1b276d10c1c9a575d33bb0d4fca1cdf186bb895c74c8a05284a89bb"
     end
     on_arm do
-      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.2/onion-gen-darwin-arm64"
-      sha256 "1726864eee5b4a11153ed8762dbd4b2f1842e9b2399dfa3a1f4ee911884abcfa"
+      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.3/onion-gen-darwin-arm64"
+      sha256 "524190c2746660b2f739a0353c5091b9387443243b506c73165f854b6ab368fc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.2/onion-gen-linux-amd64"
-      sha256 "cb9d9b45553ea6133925af4acb277d7cfe1c261a1cab7862ef072fbe1e8ee471"
+      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.3/onion-gen-linux-amd64"
+      sha256 "387e140b5210399f69fde5889bb6b4f757940a70a06814bbbb39cf772da8a876"
     end
     on_arm do
-      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.2/onion-gen-linux-arm64"
-      sha256 "c24a3ca87f170c62ca928647889968bca90fcc4ec09dd90bb53fb5ff981231c7"
+      url "https://github.com/mihalych-pro/onion-gen/releases/download/v1.0.3/onion-gen-linux-arm64"
+      sha256 "40ed6377033094f468532cd707463a7fb6c151ca17b937f33c951d9529153c65"
     end
   end
 
